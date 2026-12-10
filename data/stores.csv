@@ -1,0 +1,31 @@
+store_id,store_name,city,state,city_tier,store_format,size_sqft,opened_date,monthly_rent_inr
+ST01,Vasthram T. Nagar,Chennai,Tamil Nadu,1,Flagship,9281,2017-03-05,1949010
+ST02,Vasthram Anna Nagar,Chennai,Tamil Nadu,1,Standard,4621,2020-03-15,970410
+ST03,Vasthram Velachery,Chennai,Tamil Nadu,1,Standard,4892,2019-01-26,1027320
+ST04,Vasthram RS Puram,Coimbatore,Tamil Nadu,2,Standard,4663,2018-06-08,606190
+ST05,Vasthram Gandhipuram,Coimbatore,Tamil Nadu,2,Standard,5114,2018-05-01,664820
+ST06,Vasthram Town Hall Road,Madurai,Tamil Nadu,2,Standard,5264,2021-03-12,684320
+ST07,Vasthram Thillai Nagar,Tiruchirappalli,Tamil Nadu,2,Standard,5163,2021-12-12,671190
+ST08,Vasthram Five Roads,Salem,Tamil Nadu,3,Express,2976,2017-03-01,252960
+ST09,Vasthram Junction,Tirunelveli,Tamil Nadu,3,Express,3086,2020-04-15,262310
+ST10,Vasthram Jayanagar,Bengaluru,Karnataka,1,Flagship,8678,2017-12-16,1822380
+ST11,Vasthram Malleshwaram,Bengaluru,Karnataka,1,Standard,4732,2022-05-09,993720
+ST12,Vasthram Indiranagar,Bengaluru,Karnataka,1,Standard,5182,2022-01-16,1088220
+ST13,Vasthram Whitefield,Bengaluru,Karnataka,1,Standard,4825,2020-03-06,1013250
+ST14,Vasthram Sayyaji Rao Road,Mysuru,Karnataka,2,Standard,5083,2020-12-11,660790
+ST15,Vasthram Hampankatta,Mangaluru,Karnataka,2,Standard,4694,2019-05-21,610220
+ST16,Vasthram Koppikar Road,Hubballi,Karnataka,3,Express,2915,2025-03-15,247775
+ST17,Vasthram Ameerpet,Hyderabad,Telangana,1,Flagship,9124,2018-12-12,1916040
+ST18,Vasthram Kukatpally,Hyderabad,Telangana,1,Standard,4968,2018-03-24,1043280
+ST19,Vasthram Dilsukhnagar,Hyderabad,Telangana,1,Standard,4725,2017-10-28,992250
+ST20,Vasthram Gachibowli,Hyderabad,Telangana,1,Standard,4716,2017-06-27,990360
+ST21,Vasthram Hanamkonda,Warangal,Telangana,3,Express,3083,2026-06-05,262055
+ST22,Vasthram Dwaraka Nagar,Visakhapatnam,Andhra Pradesh,2,Standard,4673,2018-10-31,607490
+ST23,Vasthram MVP Colony,Visakhapatnam,Andhra Pradesh,2,Standard,4816,2020-05-10,626080
+ST24,Vasthram Benz Circle,Vijayawada,Andhra Pradesh,2,Standard,5264,2016-01-31,684320
+ST25,Vasthram Governorpet,Vijayawada,Andhra Pradesh,2,Standard,4972,2018-12-10,646360
+ST26,Vasthram Tilak Road,Tirupati,Andhra Pradesh,3,Express,3192,2025-08-01,271320
+ST27,Vasthram MG Road,Kochi,Kerala,2,Standard,4732,2017-04-13,615160
+ST28,Vasthram Edappally,Kochi,Kerala,2,Standard,4982,2019-11-28,647660
+ST29,Vasthram Pattom,Thiruvananthapuram,Kerala,2,Standard,4861,2018-11-10,631930
+ST30,Vasthram Mavoor Road,Kozhikode,Kerala,3,Express,2930,2026-01-10,249050

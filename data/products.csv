@@ -1,0 +1,277 @@
+product_id,product_name,category,gender_target,regional_state,mrp_inr,cost_inr,return_rate_online
+P0001,Kanchipuram Silk Saree - Classic,Silk Sarees,F,Tamil Nadu,4480,2430,0.06
+P0002,Mysore Silk Saree - Classic,Silk Sarees,F,Karnataka,13080,6790,0.06
+P0003,Pochampally Ikat Silk Saree - Classic,Silk Sarees,F,Telangana,11550,6240,0.06
+P0004,Dharmavaram Silk Saree - Classic,Silk Sarees,F,Andhra Pradesh,8500,4170,0.06
+P0005,Uppada Silk Saree - Classic,Silk Sarees,F,Andhra Pradesh,5580,3280,0.06
+P0006,Kasavu Silk Saree - Classic,Silk Sarees,F,Kerala,14690,8790,0.06
+P0007,Gadwal Silk Saree - Classic,Silk Sarees,F,Telangana,7920,3860,0.06
+P0008,Arani Silk Saree - Classic,Silk Sarees,F,Tamil Nadu,6420,3360,0.06
+P0009,Banarasi-style Silk Saree - Classic,Silk Sarees,F,All,13630,7740,0.06
+P0010,Soft Silk Saree - Classic,Silk Sarees,F,All,5350,2770,0.06
+P0011,Kanchipuram Silk Saree - Premium,Silk Sarees,F,Tamil Nadu,9810,5380,0.06
+P0012,Mysore Silk Saree - Premium,Silk Sarees,F,Karnataka,5300,2810,0.06
+P0013,Pochampally Ikat Silk Saree - Premium,Silk Sarees,F,Telangana,4870,2790,0.06
+P0014,Dharmavaram Silk Saree - Premium,Silk Sarees,F,Andhra Pradesh,9890,5880,0.06
+P0015,Uppada Silk Saree - Premium,Silk Sarees,F,Andhra Pradesh,4620,2710,0.06
+P0016,Kasavu Silk Saree - Premium,Silk Sarees,F,Kerala,7080,3920,0.06
+P0017,Gadwal Silk Saree - Premium,Silk Sarees,F,Telangana,8140,4060,0.06
+P0018,Arani Silk Saree - Premium,Silk Sarees,F,Tamil Nadu,4340,2570,0.06
+P0019,Banarasi-style Silk Saree - Premium,Silk Sarees,F,All,10380,5010,0.06
+P0020,Soft Silk Saree - Premium,Silk Sarees,F,All,7740,3990,0.06
+P0021,Kanchipuram Silk Saree - Festive,Silk Sarees,F,Tamil Nadu,8700,4470,0.06
+P0022,Mysore Silk Saree - Festive,Silk Sarees,F,Karnataka,5820,3270,0.06
+P0023,Pochampally Ikat Silk Saree - Festive,Silk Sarees,F,Telangana,6290,3390,0.06
+P0024,Dharmavaram Silk Saree - Festive,Silk Sarees,F,Andhra Pradesh,7100,3490,0.06
+P0025,Uppada Silk Saree - Festive,Silk Sarees,F,Andhra Pradesh,6820,3280,0.06
+P0026,Kasavu Silk Saree - Festive,Silk Sarees,F,Kerala,9490,5250,0.06
+P0027,Gadwal Silk Saree - Festive,Silk Sarees,F,Telangana,8100,4370,0.06
+P0028,Arani Silk Saree - Festive,Silk Sarees,F,Tamil Nadu,6250,3450,0.06
+P0029,Banarasi-style Silk Saree - Festive,Silk Sarees,F,All,3210,1760,0.06
+P0030,Soft Silk Saree - Festive,Silk Sarees,F,All,11490,6740,0.06
+P0031,Chettinad Cotton Saree - Classic,Cotton & Handloom Sarees,F,Tamil Nadu,3700,1900,0.07
+P0032,Ilkal Saree - Classic,Cotton & Handloom Sarees,F,Karnataka,1200,580,0.07
+P0033,Gadwal Cotton Saree - Classic,Cotton & Handloom Sarees,F,Telangana,3840,1880,0.07
+P0034,Mangalagiri Cotton Saree - Classic,Cotton & Handloom Sarees,F,Andhra Pradesh,3030,1660,0.07
+P0035,Kerala Kasavu Saree - Classic,Cotton & Handloom Sarees,F,Kerala,2410,1220,0.07
+P0036,Venkatagiri Saree - Classic,Cotton & Handloom Sarees,F,Andhra Pradesh,2490,1350,0.07
+P0037,Coimbatore Cotton Saree - Classic,Cotton & Handloom Sarees,F,Tamil Nadu,2090,1170,0.07
+P0038,Printed Cotton Saree - Classic,Cotton & Handloom Sarees,F,All,3700,2170,0.07
+P0039,Chettinad Cotton Saree - Premium,Cotton & Handloom Sarees,F,Tamil Nadu,1290,670,0.07
+P0040,Ilkal Saree - Premium,Cotton & Handloom Sarees,F,Karnataka,2270,1170,0.07
+P0041,Gadwal Cotton Saree - Premium,Cotton & Handloom Sarees,F,Telangana,3150,1630,0.07
+P0042,Mangalagiri Cotton Saree - Premium,Cotton & Handloom Sarees,F,Andhra Pradesh,1110,550,0.07
+P0043,Kerala Kasavu Saree - Premium,Cotton & Handloom Sarees,F,Kerala,2320,1300,0.07
+P0044,Venkatagiri Saree - Premium,Cotton & Handloom Sarees,F,Andhra Pradesh,1670,970,0.07
+P0045,Coimbatore Cotton Saree - Premium,Cotton & Handloom Sarees,F,Tamil Nadu,2930,1570,0.07
+P0046,Printed Cotton Saree - Premium,Cotton & Handloom Sarees,F,All,1000,550,0.07
+P0047,Chettinad Cotton Saree - Festive,Cotton & Handloom Sarees,F,Tamil Nadu,2290,1360,0.07
+P0048,Ilkal Saree - Festive,Cotton & Handloom Sarees,F,Karnataka,3370,1900,0.07
+P0049,Gadwal Cotton Saree - Festive,Cotton & Handloom Sarees,F,Telangana,2370,1350,0.07
+P0050,Mangalagiri Cotton Saree - Festive,Cotton & Handloom Sarees,F,Andhra Pradesh,1480,870,0.07
+P0051,Kerala Kasavu Saree - Festive,Cotton & Handloom Sarees,F,Kerala,2470,1250,0.07
+P0052,Venkatagiri Saree - Festive,Cotton & Handloom Sarees,F,Andhra Pradesh,1520,850,0.07
+P0053,Coimbatore Cotton Saree - Festive,Cotton & Handloom Sarees,F,Tamil Nadu,2520,1430,0.07
+P0054,Printed Cotton Saree - Festive,Cotton & Handloom Sarees,F,All,1100,640,0.07
+P0055,Anarkali Kurta Set - Classic,Kurtas & Ethnic Sets,F,All,1330,660,0.12
+P0056,Straight Kurta - Classic,Kurtas & Ethnic Sets,F,All,2520,1350,0.12
+P0057,Salwar Suit Set - Classic,Kurtas & Ethnic Sets,F,All,2160,1090,0.12
+P0058,Palazzo Kurta Set - Classic,Kurtas & Ethnic Sets,F,All,1500,780,0.12
+P0059,Chikankari Kurta - Classic,Kurtas & Ethnic Sets,F,All,850,460,0.12
+P0060,Half Saree Set - Classic,Kurtas & Ethnic Sets,F,All,1350,800,0.12
+P0061,Pattu Pavadai - Classic,Kurtas & Ethnic Sets,F,All,4200,2490,0.12
+P0062,Anarkali Kurta Set - Premium,Kurtas & Ethnic Sets,F,All,1050,510,0.12
+P0063,Straight Kurta - Premium,Kurtas & Ethnic Sets,F,All,860,500,0.12
+P0064,Salwar Suit Set - Premium,Kurtas & Ethnic Sets,F,All,1390,690,0.12
+P0065,Palazzo Kurta Set - Premium,Kurtas & Ethnic Sets,F,All,840,490,0.12
+P0066,Chikankari Kurta - Premium,Kurtas & Ethnic Sets,F,All,1150,590,0.12
+P0067,Half Saree Set - Premium,Kurtas & Ethnic Sets,F,All,3840,2170,0.12
+P0068,Pattu Pavadai - Premium,Kurtas & Ethnic Sets,F,All,1270,720,0.12
+P0069,Anarkali Kurta Set - Festive,Kurtas & Ethnic Sets,F,All,2080,1210,0.12
+P0070,Straight Kurta - Festive,Kurtas & Ethnic Sets,F,All,1090,650,0.12
+P0071,Salwar Suit Set - Festive,Kurtas & Ethnic Sets,F,All,2430,1240,0.12
+P0072,Palazzo Kurta Set - Festive,Kurtas & Ethnic Sets,F,All,890,490,0.12
+P0073,Chikankari Kurta - Festive,Kurtas & Ethnic Sets,F,All,3040,1730,0.12
+P0074,Half Saree Set - Festive,Kurtas & Ethnic Sets,F,All,1540,750,0.12
+P0075,Pattu Pavadai - Festive,Kurtas & Ethnic Sets,F,All,990,550,0.12
+P0076,Anarkali Kurta Set - Everyday,Kurtas & Ethnic Sets,F,All,2870,1490,0.12
+P0077,Straight Kurta - Everyday,Kurtas & Ethnic Sets,F,All,1960,980,0.12
+P0078,Salwar Suit Set - Everyday,Kurtas & Ethnic Sets,F,All,1580,860,0.12
+P0079,Palazzo Kurta Set - Everyday,Kurtas & Ethnic Sets,F,All,1100,590,0.12
+P0080,Chikankari Kurta - Everyday,Kurtas & Ethnic Sets,F,All,3000,1650,0.12
+P0081,Half Saree Set - Everyday,Kurtas & Ethnic Sets,F,All,1380,770,0.12
+P0082,Pattu Pavadai - Everyday,Kurtas & Ethnic Sets,F,All,760,410,0.12
+P0083,Anarkali Kurta Set - Designer,Kurtas & Ethnic Sets,F,All,4220,2480,0.12
+P0084,Straight Kurta - Designer,Kurtas & Ethnic Sets,F,All,740,370,0.12
+P0085,Floral Midi Dress - Classic,Women's Western Wear,F,All,880,480,0.2
+P0086,Linen Top - Classic,Women's Western Wear,F,All,1000,590,0.2
+P0087,High-rise Jeans - Classic,Women's Western Wear,F,All,2260,1090,0.2
+P0088,Co-ord Set - Classic,Women's Western Wear,F,All,1780,900,0.2
+P0089,Wrap Dress - Classic,Women's Western Wear,F,All,750,440,0.2
+P0090,Shirt Dress - Classic,Women's Western Wear,F,All,2130,1170,0.2
+P0091,Crop Top - Classic,Women's Western Wear,F,All,2240,1210,0.2
+P0092,Wide-leg Trousers - Classic,Women's Western Wear,F,All,2240,1170,0.2
+P0093,Floral Midi Dress - Premium,Women's Western Wear,F,All,580,300,0.2
+P0094,Linen Top - Premium,Women's Western Wear,F,All,760,420,0.2
+P0095,High-rise Jeans - Premium,Women's Western Wear,F,All,2860,1500,0.2
+P0096,Co-ord Set - Premium,Women's Western Wear,F,All,2770,1470,0.2
+P0097,Wrap Dress - Premium,Women's Western Wear,F,All,750,430,0.2
+P0098,Shirt Dress - Premium,Women's Western Wear,F,All,1460,870,0.2
+P0099,Crop Top - Premium,Women's Western Wear,F,All,830,500,0.2
+P0100,Wide-leg Trousers - Premium,Women's Western Wear,F,All,1120,600,0.2
+P0101,Floral Midi Dress - Festive,Women's Western Wear,F,All,520,260,0.2
+P0102,Linen Top - Festive,Women's Western Wear,F,All,870,420,0.2
+P0103,High-rise Jeans - Festive,Women's Western Wear,F,All,850,460,0.2
+P0104,Co-ord Set - Festive,Women's Western Wear,F,All,2990,1460,0.2
+P0105,Wrap Dress - Festive,Women's Western Wear,F,All,1570,780,0.2
+P0106,Shirt Dress - Festive,Women's Western Wear,F,All,710,360,0.2
+P0107,Crop Top - Festive,Women's Western Wear,F,All,1150,690,0.2
+P0108,Wide-leg Trousers - Festive,Women's Western Wear,F,All,1300,650,0.2
+P0109,Floral Midi Dress - Everyday,Women's Western Wear,F,All,1730,850,0.2
+P0110,Linen Top - Everyday,Women's Western Wear,F,All,1410,830,0.2
+P0111,High-rise Jeans - Everyday,Women's Western Wear,F,All,1130,630,0.2
+P0112,Co-ord Set - Everyday,Women's Western Wear,F,All,920,520,0.2
+P0113,Wrap Dress - Everyday,Women's Western Wear,F,All,1530,800,0.2
+P0114,Shirt Dress - Everyday,Women's Western Wear,F,All,3340,1980,0.2
+P0115,Readymade Silk Blouse - Classic,Blouses & Dupattas,F,All,2100,1120,0.08
+P0116,Embroidered Blouse - Classic,Blouses & Dupattas,F,All,910,500,0.08
+P0117,Cotton Dupatta - Classic,Blouses & Dupattas,F,All,2140,1030,0.08
+P0118,Silk Dupatta - Classic,Blouses & Dupattas,F,All,820,410,0.08
+P0119,Leggings - Classic,Blouses & Dupattas,F,All,720,370,0.08
+P0120,Readymade Silk Blouse - Premium,Blouses & Dupattas,F,All,1430,760,0.08
+P0121,Embroidered Blouse - Premium,Blouses & Dupattas,F,All,1080,620,0.08
+P0122,Cotton Dupatta - Premium,Blouses & Dupattas,F,All,450,220,0.08
+P0123,Silk Dupatta - Premium,Blouses & Dupattas,F,All,840,410,0.08
+P0124,Leggings - Premium,Blouses & Dupattas,F,All,310,170,0.08
+P0125,Readymade Silk Blouse - Festive,Blouses & Dupattas,F,All,1720,1010,0.08
+P0126,Embroidered Blouse - Festive,Blouses & Dupattas,F,All,880,520,0.08
+P0127,Cotton Dupatta - Festive,Blouses & Dupattas,F,All,330,190,0.08
+P0128,Silk Dupatta - Festive,Blouses & Dupattas,F,All,1940,1160,0.08
+P0129,Leggings - Festive,Blouses & Dupattas,F,All,2200,1190,0.08
+P0130,Readymade Silk Blouse - Everyday,Blouses & Dupattas,F,All,1300,750,0.08
+P0131,Veshti with Angavastram - Classic,Men's Ethnic Wear,M,Tamil Nadu,1430,770,0.08
+P0132,Kasavu Mundu - Classic,Men's Ethnic Wear,M,Kerala,1250,730,0.08
+P0133,Panche Set - Classic,Men's Ethnic Wear,M,Karnataka,3990,2320,0.08
+P0134,Pancha Kanduva Set - Classic,Men's Ethnic Wear,M,Andhra Pradesh,1470,740,0.08
+P0135,Silk Kurta - Classic,Men's Ethnic Wear,M,All,2830,1500,0.08
+P0136,Cotton Kurta Pyjama - Classic,Men's Ethnic Wear,M,All,1690,920,0.08
+P0137,Nehru Jacket - Classic,Men's Ethnic Wear,M,All,760,370,0.08
+P0138,Silk Veshti - Classic,Men's Ethnic Wear,M,Tamil Nadu,780,380,0.08
+P0139,Veshti with Angavastram - Premium,Men's Ethnic Wear,M,Tamil Nadu,1730,1010,0.08
+P0140,Kasavu Mundu - Premium,Men's Ethnic Wear,M,Kerala,2610,1510,0.08
+P0141,Panche Set - Premium,Men's Ethnic Wear,M,Karnataka,2810,1480,0.08
+P0142,Pancha Kanduva Set - Premium,Men's Ethnic Wear,M,Andhra Pradesh,1210,680,0.08
+P0143,Silk Kurta - Premium,Men's Ethnic Wear,M,All,610,330,0.08
+P0144,Cotton Kurta Pyjama - Premium,Men's Ethnic Wear,M,All,1820,1040,0.08
+P0145,Nehru Jacket - Premium,Men's Ethnic Wear,M,All,890,460,0.08
+P0146,Silk Veshti - Premium,Men's Ethnic Wear,M,Tamil Nadu,1170,630,0.08
+P0147,Veshti with Angavastram - Festive,Men's Ethnic Wear,M,Tamil Nadu,1950,1140,0.08
+P0148,Kasavu Mundu - Festive,Men's Ethnic Wear,M,Kerala,1360,780,0.08
+P0149,Panche Set - Festive,Men's Ethnic Wear,M,Karnataka,1560,810,0.08
+P0150,Pancha Kanduva Set - Festive,Men's Ethnic Wear,M,Andhra Pradesh,670,390,0.08
+P0151,Silk Kurta - Festive,Men's Ethnic Wear,M,All,880,460,0.08
+P0152,Cotton Kurta Pyjama - Festive,Men's Ethnic Wear,M,All,3460,1940,0.08
+P0153,Linen Shirt - Classic,Men's Shirts & T-shirts,M,All,1600,890,0.13
+P0154,Oxford Shirt - Classic,Men's Shirts & T-shirts,M,All,870,440,0.13
+P0155,Polo T-shirt - Classic,Men's Shirts & T-shirts,M,All,2000,1150,0.13
+P0156,Printed Shirt - Classic,Men's Shirts & T-shirts,M,All,990,570,0.13
+P0157,Crew T-shirt - Classic,Men's Shirts & T-shirts,M,All,2590,1540,0.13
+P0158,Formal Shirt - Classic,Men's Shirts & T-shirts,M,All,2480,1300,0.13
+P0159,Linen Shirt - Premium,Men's Shirts & T-shirts,M,All,2310,1350,0.13
+P0160,Oxford Shirt - Premium,Men's Shirts & T-shirts,M,All,2340,1150,0.13
+P0161,Polo T-shirt - Premium,Men's Shirts & T-shirts,M,All,530,320,0.13
+P0162,Printed Shirt - Premium,Men's Shirts & T-shirts,M,All,1410,710,0.13
+P0163,Crew T-shirt - Premium,Men's Shirts & T-shirts,M,All,1690,890,0.13
+P0164,Formal Shirt - Premium,Men's Shirts & T-shirts,M,All,1120,550,0.13
+P0165,Linen Shirt - Festive,Men's Shirts & T-shirts,M,All,1120,650,0.13
+P0166,Oxford Shirt - Festive,Men's Shirts & T-shirts,M,All,590,320,0.13
+P0167,Polo T-shirt - Festive,Men's Shirts & T-shirts,M,All,550,330,0.13
+P0168,Printed Shirt - Festive,Men's Shirts & T-shirts,M,All,1840,910,0.13
+P0169,Crew T-shirt - Festive,Men's Shirts & T-shirts,M,All,540,310,0.13
+P0170,Formal Shirt - Festive,Men's Shirts & T-shirts,M,All,1650,860,0.13
+P0171,Linen Shirt - Everyday,Men's Shirts & T-shirts,M,All,460,240,0.13
+P0172,Oxford Shirt - Everyday,Men's Shirts & T-shirts,M,All,890,500,0.13
+P0173,Polo T-shirt - Everyday,Men's Shirts & T-shirts,M,All,420,200,0.13
+P0174,Printed Shirt - Everyday,Men's Shirts & T-shirts,M,All,1450,790,0.13
+P0175,Crew T-shirt - Everyday,Men's Shirts & T-shirts,M,All,710,380,0.13
+P0176,Formal Shirt - Everyday,Men's Shirts & T-shirts,M,All,990,480,0.13
+P0177,Linen Shirt - Designer,Men's Shirts & T-shirts,M,All,700,370,0.13
+P0178,Oxford Shirt - Designer,Men's Shirts & T-shirts,M,All,1090,560,0.13
+P0179,Slim Jeans - Classic,Men's Trousers & Jeans,M,All,1130,550,0.15
+P0180,Chinos - Classic,Men's Trousers & Jeans,M,All,2910,1630,0.15
+P0181,Formal Trousers - Classic,Men's Trousers & Jeans,M,All,1830,950,0.15
+P0182,Cargo Trousers - Classic,Men's Trousers & Jeans,M,All,990,560,0.15
+P0183,Slim Jeans - Premium,Men's Trousers & Jeans,M,All,2290,1120,0.15
+P0184,Chinos - Premium,Men's Trousers & Jeans,M,All,1340,760,0.15
+P0185,Formal Trousers - Premium,Men's Trousers & Jeans,M,All,1830,930,0.15
+P0186,Cargo Trousers - Premium,Men's Trousers & Jeans,M,All,1350,790,0.15
+P0187,Slim Jeans - Festive,Men's Trousers & Jeans,M,All,1940,1140,0.15
+P0188,Chinos - Festive,Men's Trousers & Jeans,M,All,2060,1160,0.15
+P0189,Formal Trousers - Festive,Men's Trousers & Jeans,M,All,1190,620,0.15
+P0190,Cargo Trousers - Festive,Men's Trousers & Jeans,M,All,2530,1220,0.15
+P0191,Slim Jeans - Everyday,Men's Trousers & Jeans,M,All,1880,1080,0.15
+P0192,Chinos - Everyday,Men's Trousers & Jeans,M,All,1850,1010,0.15
+P0193,Formal Trousers - Everyday,Men's Trousers & Jeans,M,All,1080,530,0.15
+P0194,Cargo Trousers - Everyday,Men's Trousers & Jeans,M,All,1140,620,0.15
+P0195,Slim Jeans - Designer,Men's Trousers & Jeans,M,All,1380,670,0.15
+P0196,Chinos - Designer,Men's Trousers & Jeans,M,All,840,450,0.15
+P0197,Kids Pattu Pavadai - Classic,Kidswear,U,All,1170,600,0.1
+P0198,Boys Kurta Set - Classic,Kidswear,U,All,1700,850,0.1
+P0199,Kids Party Dress - Classic,Kidswear,U,All,620,350,0.1
+P0200,Kids T-shirt Pack - Classic,Kidswear,U,All,550,280,0.1
+P0201,Kids Dhoti Set - Classic,Kidswear,U,All,670,370,0.1
+P0202,School Shoes - Classic,Kidswear,U,All,390,220,0.1
+P0203,Kids Pattu Pavadai - Premium,Kidswear,U,All,2180,1300,0.1
+P0204,Boys Kurta Set - Premium,Kidswear,U,All,1980,970,0.1
+P0205,Kids Party Dress - Premium,Kidswear,U,All,1140,580,0.1
+P0206,Kids T-shirt Pack - Premium,Kidswear,U,All,410,230,0.1
+P0207,Kids Dhoti Set - Premium,Kidswear,U,All,410,210,0.1
+P0208,School Shoes - Premium,Kidswear,U,All,2190,1080,0.1
+P0209,Kids Pattu Pavadai - Festive,Kidswear,U,All,450,260,0.1
+P0210,Boys Kurta Set - Festive,Kidswear,U,All,470,260,0.1
+P0211,Kids Party Dress - Festive,Kidswear,U,All,1640,830,0.1
+P0212,Kids T-shirt Pack - Festive,Kidswear,U,All,630,310,0.1
+P0213,Kids Dhoti Set - Festive,Kidswear,U,All,790,460,0.1
+P0214,School Shoes - Festive,Kidswear,U,All,780,430,0.1
+P0215,Kids Pattu Pavadai - Everyday,Kidswear,U,All,1390,820,0.1
+P0216,Boys Kurta Set - Everyday,Kidswear,U,All,890,480,0.1
+P0217,Kids Party Dress - Everyday,Kidswear,U,All,1730,880,0.1
+P0218,Kids T-shirt Pack - Everyday,Kidswear,U,All,930,460,0.1
+P0219,Kolhapuri Sandals - Classic,Footwear,U,All,1100,540,0.16
+P0220,Juttis - Classic,Footwear,U,All,1940,1150,0.16
+P0221,Sneakers - Classic,Footwear,U,All,450,220,0.16
+P0222,Formal Shoes - Classic,Footwear,U,All,1050,560,0.16
+P0223,Heels - Classic,Footwear,U,All,1070,620,0.16
+P0224,Flip-flops - Classic,Footwear,U,All,1880,930,0.16
+P0225,Kolhapuri Sandals - Premium,Footwear,U,All,680,380,0.16
+P0226,Juttis - Premium,Footwear,U,All,2920,1590,0.16
+P0227,Sneakers - Premium,Footwear,U,All,900,510,0.16
+P0228,Formal Shoes - Premium,Footwear,U,All,2630,1480,0.16
+P0229,Heels - Premium,Footwear,U,All,2630,1520,0.16
+P0230,Flip-flops - Premium,Footwear,U,All,2970,1710,0.16
+P0231,Kolhapuri Sandals - Festive,Footwear,U,All,780,430,0.16
+P0232,Juttis - Festive,Footwear,U,All,2700,1410,0.16
+P0233,Sneakers - Festive,Footwear,U,All,740,360,0.16
+P0234,Formal Shoes - Festive,Footwear,U,All,1060,530,0.16
+P0235,Heels - Festive,Footwear,U,All,660,380,0.16
+P0236,Flip-flops - Festive,Footwear,U,All,1260,650,0.16
+P0237,Temple Jewellery Set - Classic,Jewellery & Accessories,U,All,2910,1720,0.05
+P0238,Oxidised Earrings - Classic,Jewellery & Accessories,U,All,500,280,0.05
+P0239,Bangles Set - Classic,Jewellery & Accessories,U,All,240,120,0.05
+P0240,Handbag - Classic,Jewellery & Accessories,U,All,480,270,0.05
+P0241,Watch - Classic,Jewellery & Accessories,U,All,630,380,0.05
+P0242,Leather Belt - Classic,Jewellery & Accessories,U,All,270,160,0.05
+P0243,Hair Accessories - Classic,Jewellery & Accessories,U,All,720,370,0.05
+P0244,Temple Jewellery Set - Premium,Jewellery & Accessories,U,All,2180,1290,0.05
+P0245,Oxidised Earrings - Premium,Jewellery & Accessories,U,All,690,390,0.05
+P0246,Bangles Set - Premium,Jewellery & Accessories,U,All,880,510,0.05
+P0247,Handbag - Premium,Jewellery & Accessories,U,All,3990,1990,0.05
+P0248,Watch - Premium,Jewellery & Accessories,U,All,380,230,0.05
+P0249,Leather Belt - Premium,Jewellery & Accessories,U,All,1020,580,0.05
+P0250,Hair Accessories - Premium,Jewellery & Accessories,U,All,3860,1930,0.05
+P0251,Temple Jewellery Set - Festive,Jewellery & Accessories,U,All,880,480,0.05
+P0252,Oxidised Earrings - Festive,Jewellery & Accessories,U,All,1180,580,0.05
+P0253,Bangles Set - Festive,Jewellery & Accessories,U,All,1030,580,0.05
+P0254,Handbag - Festive,Jewellery & Accessories,U,All,280,160,0.05
+P0255,Watch - Festive,Jewellery & Accessories,U,All,1710,940,0.05
+P0256,Leather Belt - Festive,Jewellery & Accessories,U,All,3070,1790,0.05
+P0257,Brass Pooja Thali Set - Classic,Home & Festive,U,All,1690,860,0.04
+P0258,Clay Diya Set - Classic,Home & Festive,U,All,200,110,0.04
+P0259,Kolam Stencil & Rangoli Set - Classic,Home & Festive,U,Tamil Nadu,1650,880,0.04
+P0260,Camphor & Agarbatti Combo - Classic,Home & Festive,U,All,830,440,0.04
+P0261,Nilavilakku Brass Lamp - Classic,Home & Festive,U,Kerala,270,160,0.04
+P0262,Cotton Bedsheet Set - Classic,Home & Festive,U,All,450,250,0.04
+P0263,Festive Torans - Classic,Home & Festive,U,All,750,420,0.04
+P0264,Onam Pookalam Kit - Classic,Home & Festive,U,Kerala,2240,1330,0.04
+P0265,Brass Pooja Thali Set - Premium,Home & Festive,U,All,2410,1370,0.04
+P0266,Clay Diya Set - Premium,Home & Festive,U,All,210,120,0.04
+P0267,Kolam Stencil & Rangoli Set - Premium,Home & Festive,U,Tamil Nadu,600,340,0.04
+P0268,Camphor & Agarbatti Combo - Premium,Home & Festive,U,All,2140,1180,0.04
+P0269,Nilavilakku Brass Lamp - Premium,Home & Festive,U,Kerala,1000,510,0.04
+P0270,Cotton Bedsheet Set - Premium,Home & Festive,U,All,2220,1130,0.04
+P0271,Festive Torans - Premium,Home & Festive,U,All,980,540,0.04
+P0272,Onam Pookalam Kit - Premium,Home & Festive,U,Kerala,300,150,0.04
+P0273,Brass Pooja Thali Set - Festive,Home & Festive,U,All,730,370,0.04
+P0274,Clay Diya Set - Festive,Home & Festive,U,All,760,430,0.04
+P0275,Kolam Stencil & Rangoli Set - Festive,Home & Festive,U,Tamil Nadu,2510,1410,0.04
+P0276,Camphor & Agarbatti Combo - Festive,Home & Festive,U,All,460,220,0.04
